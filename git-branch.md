@@ -1,0 +1,5 @@
+- main
+  - hotfix
+- develop
+  - feature
+  - fix
