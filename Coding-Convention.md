@@ -12,7 +12,7 @@
 - webpack alias를 이용해서 파일 절대 경로로 import, export 사용한다. src: @
   단, 같은 depth를 가진 파일을 import 할 때만 상대경로를 사용해준다. (예를 들어 style.ts같은 스타일 컴포넌트)
 - components, container, pages를 export할때는 하나의 파일(ex. index.ts)에 모아서 export한다.
-- 만약 해야 할 일에 관한 주석이 필요 할 경우 // TODO(이름): 해야 할 일을 적어준다
+- 만약 해야 할 일에 관한 주석이 필요 할 경우 // TODO:(이름) 해야 할 일을 적어준다
 - style은 emotion을 이용한 CSS in JS를 사용한다. 그리고 Component와 같은 depth에 style.ts을 만들어 관리한다.
 - 변수명이 길어도 좋으니 한눈에 봐도 알아볼 수 있는 최대한 명시적인 변수명을 정해준다.
 - z-index는 변수를 이용하여 관리하되 5단위로 사용해준다.
