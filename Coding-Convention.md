@@ -4,7 +4,7 @@
 
 - ASI를 이용하지 않고 세미콜론을 필수적으로 써준다. (prettier로 관리).
 
-- 함수는 화살표 함수로 작성한다. 만약 에디터가 JSX와 제네릭을 혼동할땐 `<T extends unknown>`사용, (프로토타입 메서드 제외)
+- 함수는 화살표 함수로만 작성한다. 만약 에디터가 JSX와 제네릭을 혼동할땐 `<T extends unknown>`사용, (프로토타입 메서드 제외)
 - var를 쓰지 않고, const와 let을 사용한다.(const를 주로 쓰되 변수의 값 변경이 필요할 경우 let을 쓴다.)
 - image, svg는 kebab-case 사용하여 네이밍한다.(ex. erase-check.svg).
 - 변수명은 camelCase로 작성한다. (issueLabel). 만약 서버에서 카멜케이스가 아닌 형태로 내려온다면 카멜케이스로 파싱하여 사용한다.
