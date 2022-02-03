@@ -56,7 +56,7 @@ const Calendar = ({}: Props) => {
 
 - StyledComponent에 props가 존재 할 경우 아래와 같은 형식으로 작성해준다. Props에 대한 타입(제레닉)은 Styled + 컴포넌트명 + Props로 interface명을 지어준다.
 ```tsx
-interface StyleContainerProps {
+interface StyledContainerProps {
   size: InputSize;
 }
 
