@@ -54,7 +54,7 @@ const Calendar = ({}: Props) => {
 };
 ```
 
-- StyledComponent에 props가 존재 할 경우 아래와 같은 형식으로 작성해준다.
+- StyledComponent에 props가 존재 할 경우 아래와 같은 형식으로 작성해준다. 만약 제레닉이 필요한 경우 경우 Styled + 컴포넌트명 + Props로 interface명을 지어준다.
 ```tsx
 interface StyleContainerProps {
   size: InputSize;
@@ -70,7 +70,7 @@ const Container = styled.div<StyledContainerProps>`
 `
 ```
 
-만약 props가 없는 경우 아래처럼 일반적인 StyledComponent처럼 사용해준다.
+- 만약 props가 없는 경우 아래처럼 일반적인 StyledComponent처럼 사용해준다.
 ```tsx
 const Container = styled.div`
   color: white;
