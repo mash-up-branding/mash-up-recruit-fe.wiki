@@ -53,3 +53,26 @@ const Calendar = ({}: Props) => {
   );
 };
 ```
+
+- StyledComponent에 props가 존재 할 경우 아래와 같은 형식으로 작성해준다.
+```tsx
+interface StyleContainerProps {
+  size: InputSize;
+}
+
+const Container = styled.div<StyledContainerProps>`
+  ${({size, theme}) => css`
+    ${theme.fonts.kr.regular15};
+    ${getInputSizeStyle(size, theme)};
+    color: ${theme.color.white};
+    display: flex;
+  `}
+`
+```
+
+만약 props가 없는 경우 아래처럼 일반적인 StyledComponent처럼 사용해준다.
+```tsx
+const Container = styled.div`
+  color: white;
+`
+```
