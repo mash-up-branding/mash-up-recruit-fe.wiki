@@ -1,1 +1,1 @@
-![mash-up-branding-branch-convention](https://user-images.githubusercontent.com/71176945/153715472-9519e97f-6560-4e33-acf8-31531a69cfc1.png)
+<img width="800" alt="branding-web-git-convention" src="https://user-images.githubusercontent.com/71176945/223461327-74bc40d3-ee61-4bc3-8ad7-f03c394bccc6.png">
